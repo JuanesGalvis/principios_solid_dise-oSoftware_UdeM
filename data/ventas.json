@@ -1,0 +1,40 @@
+[
+  {
+    "fecha": "01/08/2025",
+    "items": [
+      {
+        "sku": "EA001",
+        "cantidad": 3.0,
+        "subtotal": 15.0
+      },
+      {
+        "sku": "EA002",
+        "cantidad": 1.0,
+        "subtotal": 5000.0
+      }
+    ],
+    "total": 5015.0
+  },
+  {
+    "fecha": "02/08/2025",
+    "items": [
+      {
+        "sku": "SP999",
+        "cantidad": 10.0,
+        "subtotal": 500000.0
+      }
+    ],
+    "total": 500000.0
+  },
+  {
+    "fecha": "03/08/2025",
+    "items": [
+      {
+        "sku": "SP777",
+        "cantidad": 6.0,
+        "subtotal": 2520.0
+      }
+    ],
+    "total": 2520.0
+  }
+]

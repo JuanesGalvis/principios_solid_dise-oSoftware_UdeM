@@ -1,0 +1,42 @@
+[
+  {
+    "sku": "EA001",
+    "nombre": "Cuaderno",
+    "descripcion": "Cuaderno rayado",
+    "unidades_disponibles": 47.0,
+    "precio_unitario": 4000.0,
+    "unidad_stock": "unidades"
+  },
+  {
+    "sku": "SP777",
+    "nombre": "Lápiz Promo",
+    "descripcion": "Paquete promocional",
+    "unidades_disponibles": 30.0,
+    "precio_unitario": 700.0,
+    "unidad_stock": "unidades"
+  },
+  {
+    "sku": "EA002",
+    "nombre": "Cartuchera",
+    "descripcion": "Util escolar",
+    "unidades_disponibles": 99.0,
+    "precio_unitario": 5000.0,
+    "unidad_stock": "unidades"
+  },
+  {
+    "sku": "SP999",
+    "nombre": "Promocion Kit Escolar",
+    "descripcion": "Kit para arte",
+    "unidades_disponibles": 40.0,
+    "precio_unitario": 100000.0,
+    "unidad_stock": "unidades"
+  },
+  {
+    "sku": "EA003",
+    "nombre": "Regla",
+    "descripcion": "Regla de 30cm",
+    "unidades_disponibles": 150.0,
+    "precio_unitario": 200.0,
+    "unidad_stock": "unidades"
+  }
+]
